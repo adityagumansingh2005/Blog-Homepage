@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>My Blog</h1>
+    <p>Thoughts, stories & ideas</p>
+</header>
+
+<!-- Search & Filter -->
+<section class="controls">
+    <input type="text" id="searchInput" placeholder="Search blog...">
+
+    <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="tech">Tech</option>
+        <option value="design">Design</option>
+        <option value="lifestyle">Lifestyle</option>
+    </select>
+</section>
+
+<!-- Blog Cards -->
+<section class="blog-container" id="blogContainer">
+
+    <div class="blog-card" data-category="tech">
+        <h3>Getting Started with JavaScript</h3>
+        <p class="category">Tech</p>
+        <p>Learn the basics of JavaScript and how it works in browsers.</p>
+    </div>
+
+    <div class="blog-card" data-category="design">
+        <h3>UI Design Principles</h3>
+        <p class="category">Design</p>
+        <p>Essential UI principles every developer should know.</p>
+    </div>
+
+    <div class="blog-card" data-category="lifestyle">
+        <h3>Productive Morning Routine</h3>
+        <p class="category">Lifestyle</p>
+        <p>Simple habits to boost your productivity every day.</p>
+    </div>
+
+    <div class="blog-card" data-category="tech">
+        <h3>HTML & CSS Best Practices</h3>
+        <p class="category">Tech</p>
+        <p>Write clean and maintainable HTML and CSS code.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Aditya Gumansingh | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
